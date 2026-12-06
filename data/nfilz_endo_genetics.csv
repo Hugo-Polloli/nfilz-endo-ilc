@@ -1,0 +1,24 @@
+variant_id,rsid,effect_allele,other_allele,cohort,trait,category,beta,se,z,p,eaf,coloc_h4_with_endo
+19_8676789_G_A,rs2967684,A,G,Koller_EUR,"Endometriosis (Discovery, includes FinnGen)",discovery,,,6.411,1.449e-10,0.1063,
+19_8677078_C_T,rs4499342,T,C,Koller_EUR,"Endometriosis (Discovery, includes FinnGen)",discovery,,,6.441,1.184e-10,0.1058,
+19_8676789_G_A,rs2967684,A,G,Koller_wo_Adeno,Endometriosis excl. adenomyosis (UKB+AoU only),non_overlap_rep,,,3.829,0.0001284,0.1501,
+19_8677078_C_T,rs4499342,T,C,Koller_wo_Adeno,Endometriosis excl. adenomyosis (UKB+AoU only),non_overlap_rep,,,3.753,0.0001748,0.149,
+19_8676789_G_A,rs2967684,A,G,Koller_EAS,Endometriosis (East Asian),ancestry_rep,,,0.745,0.4561,0.1544,
+19_8677078_C_T,rs4499342,T,C,Koller_EAS,Endometriosis (East Asian),ancestry_rep,,,0.819,0.4128,0.1544,
+19_8676789_G_A,rs2967684,A,G,Koller_Adeno,Adenomyosis (EUR),negative_control,,,-0.5,0.6172,0.1929,
+19_8677078_C_T,rs4499342,T,C,Koller_Adeno,Adenomyosis (EUR),negative_control,,,-0.567,0.5705,0.1925,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,"Endometriosis (All, N14_ENDOMETRIOSIS)",non_overlap_rep,0.0699,0.01305,5.3561,8.50374e-08,0.2243,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,Endometriosis ASRM Stage III/IV,subtype,0.12587,0.01699,7.4089,1.27321e-13,0.223,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,Endometriosis of ovary (Endometrioma),subtype,0.12285,0.01964,6.2564,3.93795e-10,0.224,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,Endometriosis of pelvic peritoneum,subtype,0.09386,0.01995,4.7044,2.54636e-06,0.2238,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,Deep infiltrating endometriosis,subtype,0.14574,0.02717,5.3632,8.17598e-08,0.2225,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,Endometriosis of rectovaginal septum/vagina,subtype,0.15687,0.0299,5.2474,1.54301e-07,0.2235,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,Adenomyosis (N14_ENDOMETRIOSIS_UTERUS),negative_control,-0.02578,0.02365,-1.0901,0.275672,0.2225,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,Uterine fibroids (CD2_BENIGN_LEIOMYOMA_UTERI),negative_control,0.0181,0.00947,1.9108,0.0560299,0.223,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,PCOS (E4_PCOS_BROAD),negative_control,0.03313,0.02507,1.3215,0.186344,0.2231,
+19_8676789_G_A,rs2967684,A,G,FinnGen_R12,Menorrhagia (N14_MENORRHAGIA),negative_control,0.02244,0.01153,1.946,0.0516523,0.2228,
+19_8677078_C_T,rs4499342,T,C,OT26.09_GCST,Offspring birth weight,phewas_twin,-0.04368,0.00419,-10.4205,2e-25,0.106,0.9809
+19_8677078_C_T,rs4499342,T,C,OT26.09_GCST,Atopic dermatitis,phewas_twin,0.1068,0.0104,10.2692,1.5570000410079954e-24,0.106,
+19_8677078_C_T,rs4499342,T,C,OT26.09_GCST,"Basophil (fraction, mean, inv-norm transformed)",phewas_twin,-0.04316,0.00498,-8.6719,4.500000000000001e-18,0.106,
+19_8677078_C_T,rs4499342,T,C,OT26.09_GCST,Eczema,phewas_twin,,,,1e-17,0.106,0.9808
+19_8677078_C_T,rs4499342,T,C,OT26.09_GCST,Hypothyroidism,phewas_twin,-0.0339,0.0047,-7.2128,4.407999992370606e-13,0.106,0.9796
